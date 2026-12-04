@@ -40,7 +40,7 @@
     "rgb_matrix": {
         "driver": "ws2812",
         "split_count": [36, 36],
-        "max_brightness": 100,
+        "max_brightness": 135,
         "default": {
             "animation": "breathing"
         },
